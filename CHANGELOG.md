@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.5](https://github.com/hseeberger/breaking-bump/compare/v0.1.4...v0.1.5) - 2026-12-08
+
+### Miscellaneous Tasks
+
+- Update Cargo.lock dependencies
+
+
 ## [0.1.4](https://github.com/hseeberger/breaking-bump/compare/v0.1.3...v0.1.4) - 2026-11-19
 
 ### Features
